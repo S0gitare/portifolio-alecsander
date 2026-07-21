@@ -70,3 +70,25 @@ window.addEventListener("scroll", () => {
     header.style.boxShadow = "none";
   }
 });
+
+// Menu mobile (hambúrguer)
+const navToggle = document.getElementById("nav-toggle");
+const navMenu = document.getElementById("nav-links");
+if (navToggle && navMenu) {
+  const closeMenu = () => {
+    navMenu.classList.remove("open");
+    navToggle.setAttribute("aria-expanded", "false");
+    navToggle.innerHTML = '<i data-lucide="menu"></i>';
+    lucide.createIcons();
+  };
+  navToggle.addEventListener("click", () => {
+    const isOpen = navMenu.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+    navToggle.innerHTML = isOpen ? '<i data-lucide="x"></i>' : '<i data-lucide="menu"></i>';
+    lucide.createIcons();
+  });
+  // Fecha o menu ao clicar em um link
+  navMenu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeMenu);
+  });
+}
