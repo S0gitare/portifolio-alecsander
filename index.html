@@ -3,7 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Alecsander H. S. Lima | Portfólio</title>
+    <title>Alecsander Lima | Engenharia de IA &amp; Desenvolvimento Full Stack</title>
+    <meta
+      name="description"
+      content="Engenheiro de IA Aplicada e Desenvolvedor Full Stack (Python, FastAPI, TypeScript, React). Tech Lead de Desenvolvimento e Automação criando agentes de IA autônomos, pipelines RAG e sistemas em produção."
+    />
+    <meta property="og:title" content="Alecsander Lima | Engenharia de IA &amp; Desenvolvimento Full Stack" />
+    <meta
+      property="og:description"
+      content="Tech Lead de Desenvolvimento e Automação. Arquitetura de agentes de IA (Fiscal &amp; Contábil), RAG, integrações e sistemas Full Stack com Python, FastAPI, TypeScript e React."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://s0gitare.github.io/portifolio-alecsander/" />
     <link rel="stylesheet" href="src/assets/css/style.css" />
     <script src="src/assets/js/tailwind.min.js"></script>
     <script src="src/assets/js/lucide.min.js"></script>
@@ -30,13 +41,14 @@
   <body>
     <header class="header">
       <nav class="nav-menu container">
-        <div class="logo">
+        <a href="#home" class="logo">
           <i data-lucide="terminal"></i>
-          <span>AHSL</span>
-        </div>
+          <span>ALECSANDER.DEV</span>
+        </a>
         <ul class="nav-links" id="nav-links">
           <li><a href="#home" class="nav-link">Início</a></li>
           <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#experiencia" class="nav-link">Experiência</a></li>
           <li><a href="#formacao" class="nav-link">Formação</a></li>
           <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
           <li><a href="#contato" class="nav-link">Contato</a></li>
@@ -46,37 +58,61 @@
         </button>
       </nav>
     </header>
+
     <main>
       <section id="home" class="hero section-nav">
         <div class="container hero-content">
           <div class="hero-text">
-            <span class="badge">Estudante de Computação & Desenvolvedor</span>
-            <h1>Alecsander H. S. Lima</h1>
+            <span class="badge">Tech Lead · IA Aplicada &amp; Full Stack</span>
+            <h1>Alecsander Lima</h1>
             <h2 class="hero-subtitle">
-              Analista de T.I | Desenvolvedor Júnior | Python & JavaScript
+              Engenheiro de IA Aplicada &amp; Desenvolvedor Full Stack
             </h2>
             <p>
-              Desenvolvedor Júnior com experiência prática em aplicações web, APIs e automações usando Python e JavaScript.
-              Graduando em Ciência da Computação e Análise e Desenvolvimento de Sistemas (ADS).
+              Lidero a frente de Desenvolvimento e Automação na Grupo Planning, arquitetando
+              agentes de IA autônomos (Fiscal e Contábil), pipelines RAG e sistemas Full Stack em
+              produção com Python, FastAPI, TypeScript, React e Docker para escalar operações sem
+              crescimento linear de equipe.
             </p>
             <div class="hero-btns">
-              <a href="#portfolio" class="btn-secondary">
+              <a href="#portfolio" class="btn-primary">
                 <i data-lucide="layout-grid"></i>
-                <span>Projetos</span>
+                <span>Ver Projetos</span>
               </a>
-              <a href="#sobre" class="btn-secondary">
-                <i data-lucide="user"></i>
-                <span>Sobre mim</span>
+              <a href="#experiencia" class="btn-secondary">
+                <i data-lucide="briefcase"></i>
+                <span>Trajetória</span>
+              </a>
+            </div>
+            <div class="hero-social-row">
+              <a
+                href="https://github.com/S0gitare"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hero-social-link"
+              >
+                <i data-lucide="git-branch"></i>
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/alecsanderhslima"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hero-social-link"
+              >
+                <i data-lucide="globe"></i>
+                <span>LinkedIn</span>
               </a>
             </div>
           </div>
           <div class="hero-visual">
             <div class="profile-placeholder">
-              <img src="images/eu.jpg" alt="Alecsander H. S. Lima" class="profile-img">
+              <img src="images/eu.jpg" alt="Alecsander Lima" class="profile-img" />
             </div>
           </div>
         </div>
       </section>
+
       <section id="sobre" class="section reveal section-nav">
         <div class="container">
           <div class="section-header">
@@ -85,164 +121,465 @@
           <div class="about-content">
             <div class="about-text">
               <p>
-                Olá! Sou Analista de TI e Desenvolvedor Júnior, com foco no desenvolvimento de aplicações web, APIs e back-end usando Python e JavaScript. Tenho experiência em integração de sistemas, modelagem de bancos de dados e deploy com Docker em ambiente de produção, e exploro constantemente novas tecnologias para construir soluções eficientes e automatizar processos.
+                Desenvolvedor Full Stack e Engenheiro de IA Aplicada, atuando como Líder Técnico de
+                Desenvolvimento e Automação na Grupo Planning — onde evoluí de estagiário a Tech
+                Lead em menos de dois anos entregando sistemas internos, integrações e automações em
+                produção.
+              </p>
+              <p>
+                Meu trabalho conecta engenharia de software prática a impacto operacional real:
+                arquitetura e infraestrutura de agentes autônomos (com foco atual em Agente Fiscal e
+                Agente Contábil), criação de tools determinísticas, bancos vetoriais (RAG), IA em
+                nuvem e local, APIs em Python/FastAPI, interfaces em React/SvelteKit e deploy em
+                servidores na nuvem com Docker e Linux.
               </p>
             </div>
             <div class="about-skills">
-              <h3>TECNOLOGIAS & HABILIDADES</h3>
-              <div class="skills-mini-grid">
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/pyhon.png" alt="Python"></div>
-                  <span>Python</span>
+              <h3>Stack &amp; Especialidades</h3>
+              <div class="stack-group-grid">
+                <div class="stack-group-card">
+                  <div class="stack-group-title">
+                    <i data-lucide="bot"></i>
+                    <span>IA &amp; Agentes</span>
+                  </div>
+                  <div class="stack-pills">
+                    <span class="stack-pill">Agentes de IA</span>
+                    <span class="stack-pill">Orquestração &amp; Tools</span>
+                    <span class="stack-pill">LLMs (Nuvem &amp; Local)</span>
+                    <span class="stack-pill">RAG &amp; ChromaDB</span>
+                    <span class="stack-pill">n8n</span>
+                  </div>
                 </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/javascript.png" alt="JavaScript"></div>
-                  <span>JavaScript</span>
+                <div class="stack-group-card">
+                  <div class="stack-group-title">
+                    <i data-lucide="server"></i>
+                    <span>Back-end &amp; Dados</span>
+                  </div>
+                  <div class="stack-pills">
+                    <span class="stack-pill">Python</span>
+                    <span class="stack-pill">FastAPI</span>
+                    <span class="stack-pill">Node.js</span>
+                    <span class="stack-pill">PostgreSQL</span>
+                    <span class="stack-pill">MySQL</span>
+                    <span class="stack-pill">APIs REST &amp; Integrações</span>
+                  </div>
                 </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/html.png" alt="HTML5"></div>
-                  <span>HTML5</span>
+                <div class="stack-group-card">
+                  <div class="stack-group-title">
+                    <i data-lucide="layout"></i>
+                    <span>Front-end</span>
+                  </div>
+                  <div class="stack-pills">
+                    <span class="stack-pill">TypeScript</span>
+                    <span class="stack-pill">React</span>
+                    <span class="stack-pill">SvelteKit</span>
+                    <span class="stack-pill">JavaScript</span>
+                    <span class="stack-pill">HTML5 &amp; CSS3</span>
+                  </div>
                 </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/css.png" alt="CSS3"></div>
-                  <span>CSS3</span>
-                </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/sql.png" alt="SQL"></div>
-                  <span>SQL</span>
-                </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/postgre.png" alt="PostgreSQL"></div>
-                  <span>PostgreSQL</span>
-                </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/mysql.png" alt="MySQL"></div>
-                  <span>MySQL</span>
-                </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/docker.png" alt="Docker"></div>
-                  <span>Docker</span>
-                </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/git.png" alt="Git"></div>
-                  <span>Git</span>
-                </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/n8n.png" alt="n8n"></div>
-                  <span>n8n</span>
-                </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/power bi.png" alt="Power BI"></div>
-                  <span>Power BI</span>
-                </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/pandas.png" alt="Pandas"></div>
-                  <span>Pandas</span>
-                </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/jupyter.png" alt="Jupyter"></div>
-                  <span>Jupyter</span>
-                </div>
-                <div class="skill-item-icon">
-                  <div class="icon-box"><img src="images/excel.png" alt="Excel"></div>
-                  <span>Excel</span>
+                <div class="stack-group-card">
+                  <div class="stack-group-title">
+                    <i data-lucide="container"></i>
+                    <span>Infra &amp; Cloud</span>
+                  </div>
+                  <div class="stack-pills">
+                    <span class="stack-pill">Docker</span>
+                    <span class="stack-pill">Linux</span>
+                    <span class="stack-pill">Cloud &amp; VMs</span>
+                    <span class="stack-pill">Nginx</span>
+                    <span class="stack-pill">Git</span>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <section id="formacao" class="section bg-alt reveal section-nav">
+
+      <section id="experiencia" class="section bg-alt reveal section-nav">
+        <div class="container">
+          <div class="section-header">
+            <h2>Experiência</h2>
+          </div>
+          <div class="timeline-wrapper">
+            <div class="timeline-company-header">
+              <div>
+                <h3>Grupo Planning</h3>
+                <span>1 ano e 8 meses · Belém, PA</span>
+              </div>
+              <span class="timeline-badge">Evolução Contínua</span>
+            </div>
+
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card">
+                  <div class="timeline-top">
+                    <h4>Líder Técnico de Desenvolvimento e Automação</h4>
+                    <span class="timeline-period">nov. de 2026 – o momento · Remoto</span>
+                  </div>
+                  <p class="timeline-summary">
+                    Liderança da frente de Desenvolvimento, Automação e Engenharia de IA para escalar
+                    operação e carteira de clientes sem crescimento linear de equipe.
+                  </p>
+                  <ul class="timeline-bullets">
+                    <li>
+                      Arquitetura, orquestração e infraestrutura de agentes autônomos de alta
+                      complexidade — com foco no <strong>Agente Fiscal</strong> (fluxo completo
+                      multiempresa) e no <strong>Agente Contábil</strong>.
+                    </li>
+                    <li>
+                      Criação de tools, scripts determinísticos, pipelines RAG com bancos vetoriais
+                      e operação de sistemas de IA em nuvem e localmente.
+                    </li>
+                    <li>
+                      Desenvolvimento de APIs REST, integrações entre sistemas/ERPs, plataformas
+                      Full Stack e gestão de servidores/VMs em nuvem com Docker e Linux.
+                    </li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card">
+                  <div class="timeline-top">
+                    <h4>Desenvolvedor Full Stack</h4>
+                    <span class="timeline-period">ago. de 2026 – out. de 2026 · Híbrido</span>
+                  </div>
+                  <p class="timeline-summary">
+                    Desenvolvimento ponta a ponta de sistemas internos críticos do levantamento com
+                    a diretoria e áreas até o deploy em produção.
+                  </p>
+                  <ul class="timeline-bullets">
+                    <li>
+                      <strong>Relatório Nexus:</strong> plataforma de indicadores executivos (React,
+                      TypeScript, FastAPI, PostgreSQL) com processamento sensível em memória (LGPD).
+                    </li>
+                    <li>
+                      <strong>Argus:</strong> sistema de gestão de TI (React, Express, Prisma,
+                      PostgreSQL, JWT) que substituiu controles manuais em planilhas.
+                    </li>
+                    <li>
+                      <strong>Monitor de Presença &amp; Skills de IA:</strong> API FastAPI integrada
+                      à rede MikroTik e automações com LLMs para rotinas de ERP contábil.
+                    </li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-card">
+                  <div class="timeline-top">
+                    <h4>Estagiário de TI</h4>
+                    <span class="timeline-period">mai. de 2025 – ago. de 2026 · Híbrido</span>
+                  </div>
+                  <p class="timeline-summary">
+                    Transição rápida de suporte técnico para desenvolvimento web, APIs e automações
+                    em produção.
+                  </p>
+                  <ul class="timeline-bullets">
+                    <li>
+                      Desenvolvimento end-to-end da Intranet Corporativa com PocketBase, Nginx,
+                      login OTP por domínio corporativo e proteção de borda (Cookie Gate).
+                    </li>
+                    <li>
+                      Construção de APIs e automações operacionais com Python, JavaScript e n8n,
+                      além de modelagem PostgreSQL/MySQL e deploy com Docker em nuvem.
+                    </li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="formacao" class="section reveal section-nav">
         <div class="container">
           <div class="section-header">
             <h2>Formação e Conhecimentos</h2>
           </div>
           <div class="w-full grid grid-cols-1 md:grid-cols-10 gap-6 items-stretch">
-            <section class="md:col-span-3 bg-card-bg border border-card-border rounded-xl p-6 flex flex-col" data-purpose="education-card">
+            <section class="md:col-span-4 bg-card-bg border border-card-border rounded-xl p-6 flex flex-col" data-purpose="education-card">
               <h3 class="text-xl font-bold mb-6 text-center text-white">Educação</h3>
-              <ul class="list-none flex flex-col items-center justify-around flex-grow">
+              <ul class="list-none flex flex-col items-center justify-around flex-grow gap-8">
                 <li class="text-center flex flex-col items-center">
                   <div class="mb-2 h-12 w-12 flex items-center justify-center">
-                    <img src="images/Ciência da Computação.png" alt="Ciência da Computação" class="max-h-full max-w-full object-contain filter grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
-                  </div>
-                  <div class="font-bold text-sm">Ciência da Computação</div>
-                  <div class="text-text-secondary text-[12px]">UNINTER (Em andamento)</div>
-                </li>
-                <li class="text-center flex flex-col items-center mt-12">
-                  <div class="mb-2 h-12 w-12 flex items-center justify-center">
-                    <img src="images/Análise e Desenvolvimento de Sistemas.png" alt="Análise e Desenv. de Sistemas" class="max-h-full max-w-full object-contain filter grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <img
+                      src="images/Análise e Desenvolvimento de Sistemas.png"
+                      alt="Análise e Desenvolvimento de Sistemas"
+                      class="max-h-full max-w-full object-contain filter grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                    />
                   </div>
                   <div class="font-bold text-sm">Análise e Desenv. de Sistemas</div>
-                  <div class="text-text-secondary text-[12px]">UNIP (Em andamento)</div>
+                  <div class="text-text-secondary text-[12px]">UNIP · Conclusão em fev. de 2027</div>
+                </li>
+                <li class="text-center flex flex-col items-center">
+                  <div class="mb-2 h-12 w-12 flex items-center justify-center">
+                    <img
+                      src="images/Ciência da Computação.png"
+                      alt="Ciência da Computação"
+                      class="max-h-full max-w-full object-contain filter grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                    />
+                  </div>
+                  <div class="font-bold text-sm">Bacharelado em Ciência da Computação</div>
+                  <div class="text-text-secondary text-[12px]">UNINTER · 2025 – 2029</div>
                 </li>
               </ul>
             </section>
-            <section class="md:col-span-7 bg-card-bg border border-card-border rounded-xl p-6" data-purpose="courses-card">
-              <h3 class="text-xl font-bold mb-6">Cursos Complementares</h3>
-              <div class="columns-1 lg:columns-2 gap-16">
+            <section class="md:col-span-6 bg-card-bg border border-card-border rounded-xl p-6" data-purpose="courses-card">
+              <h3 class="text-xl font-bold mb-6">Especializações &amp; Certificações</h3>
+              <div class="columns-1 lg:columns-2 gap-10">
                 <ul class="custom-list list-none">
-                  <li><span class="font-medium text-[13px]">Python3 Geral</span></li>
-                  <li><span class="font-medium text-[13px]">FastAPI – APIs Modernas com Python</span></li>
-                  <li><span class="font-medium text-[13px]">Padrões de Projeto (Design Patterns) com Python</span></li>
-                  <li><span class="font-medium text-[13px]">Docker Avançado</span></li>
+                  <li><span class="font-medium text-[13px]">IA &amp; Machine Learning (2026)</span></li>
+                  <li><span class="font-medium text-[13px]">Fundamentos de Engenharia de Dados (DSA)</span></li>
+                  <li><span class="font-medium text-[13px]">FastAPI — APIs Modernas com Python</span></li>
+                  <li><span class="font-medium text-[13px]">Design Patterns com Python</span></li>
+                  <li><span class="font-medium text-[13px]">Docker — Containers em Produção</span></li>
                   <li><span class="font-medium text-[13px]">Banco de Dados SQL e NoSQL</span></li>
                   <li><span class="font-medium text-[13px]">YAML Zero To Master</span></li>
-                  <li><span class="font-medium text-[13px]">Fundamentos de Engenharia de Dados</span></li>
-                  <li><span class="font-medium text-[13px]">Power BI Completo</span></li>
-                  <li class="mb-0"><span class="font-medium text-[13px]">Análise de Dados com Python e Pandas</span></li>
+                  <li class="mb-0"><span class="font-medium text-[13px]">Inglês — Nível Intermediário</span></li>
                 </ul>
               </div>
             </section>
           </div>
         </div>
       </section>
-      <section id="portfolio" class="section reveal section-nav">
+
+      <section id="portfolio" class="section bg-alt reveal section-nav">
         <div class="container">
           <div class="section-header">
-            <h2>Portfólio</h2>
+            <h2>Projetos em Destaque</h2>
           </div>
           <div class="grid-layout">
-            <div class="card portfolio-card">
-              <div class="card-image-placeholder">
-                <img src="images/fasturl.png" alt="FastUrl - Encurtador de links com FastAPI" class="w-full h-full object-cover">
+            <article class="card portfolio-card">
+              <div class="card-image-placeholder card-visual-banner">
+                <div class="visual-banner-icons">
+                  <i data-lucide="bot"></i>
+                  <i data-lucide="workflow"></i>
+                  <i data-lucide="database"></i>
+                </div>
+                <span class="project-kind-badge">Em Produção · Grupo Planning</span>
               </div>
               <div class="card-content">
-                <h3 class="text-center">FastUrl – Encurtador de Links com FastAPI</h3>
-                <p class="text-center">Encurtador de links moderno e minimalista construído com FastAPI e Python. Permite a criação de slugs personalizados e links com expiração automática, com foco em uma API rápida, assíncrona e bem estruturada, seguindo boas práticas de desenvolvimento back-end e documentação automática dos endpoints.</p>
+                <h3>Agentes de IA Operacionais (Fiscal &amp; Contábil)</h3>
+                <p>
+                  Arquitetura e infraestrutura de agentes autônomos que executam fluxos fiscais e
+                  contábeis multiempresa de ponta a ponta, combinando orquestração, tools
+                  determinísticas em Python, RAG vetorial e IA em nuvem/local para escalar a
+                  operação sem crescimento linear de equipe.
+                </p>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>AI Agents</span>
+                  <span>RAG</span>
+                  <span>IA Local</span>
+                  <span>FastAPI</span>
+                </div>
               </div>
-            </div>
-            <div class="card portfolio-card">
-              <div class="card-image-placeholder">
-                <img src="images/intranet.png" alt="Intranet Corporativa - Grupo Planning" class="w-full h-full object-cover">
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-image-placeholder card-visual-banner">
+                <div class="visual-banner-icons">
+                  <i data-lucide="map-pin"></i>
+                  <i data-lucide="compass"></i>
+                  <i data-lucide="recycle"></i>
+                </div>
+                <span class="project-kind-badge">Open Source · Ao Vivo</span>
               </div>
               <div class="card-content">
-                <h3 class="text-center">Intranet Corporativa</h3>
-                <p class="text-center">Desenvolvimento end-to-end da nova Intranet do Grupo Planning: um portal interno exclusivo, projetado para centralizar informações, ferramentas e comunicação entre os colaboradores. Projeto web com interface responsiva construída em HTML5 e CSS3, incluindo uma tela de autenticação segura, com atenção à experiência do usuário e à organização das informações institucionais.</p>
+                <h3>ReCircuito — Guia de Descarte Eletrônico</h3>
+                <p>
+                  Plataforma pública com 140 pontos de coleta mapeados em 32 bairros de Belém (PA).
+                  Busca por CEP ou geolocalização (Haversine), mapa interativo com rotas, status de
+                  horário local, acessibilidade WCAG 2.1 AA e conformidade com a LGPD.
+                </p>
+                <div class="project-tags">
+                  <span>Python 3.12</span>
+                  <span>FastAPI</span>
+                  <span>SvelteKit 2</span>
+                  <span>TypeScript</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://recircuito.info"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-link"
+                  >
+                    <i data-lucide="external-link"></i>
+                    <span>Acessar Projeto</span>
+                  </a>
+                  <a
+                    href="https://github.com/S0gitare/recircuito"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-link"
+                  >
+                    <i data-lucide="code-2"></i>
+                    <span>GitHub</span>
+                  </a>
+                </div>
               </div>
-            </div>
-            <div class="card portfolio-card">
-              <div class="card-image-placeholder">
-                <img src="images/bot whatsapp.png" alt="Bot de WhatsApp com Inteligência Artificial" class="w-full h-full object-cover">
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-image-placeholder card-visual-banner">
+                <div class="visual-banner-icons">
+                  <i data-lucide="file-search"></i>
+                  <i data-lucide="layers"></i>
+                  <i data-lucide="cpu"></i>
+                </div>
+                <span class="project-kind-badge">Open Source · RAG</span>
               </div>
               <div class="card-content">
-                <h3 class="text-center">Bot de WhatsApp com Inteligência Artificial</h3>
-                <p class="text-center">Desenvolvimento de um assistente virtual autônomo para WhatsApp, com o intuito de automatizar fluxos de comunicação, processar mídias e fornecer atendimento inteligente. Construído sob uma arquitetura modular e poliglota, o sistema combina a agilidade do ecossistema Node.js para comunicação assíncrona em tempo real com a robustez do Python e SQLite para persistência de dados, tudo isso potencializado pela Inteligência Artificial do Google Gemini.</p>
+                <h3>knowledge-indexer — Pipeline RAG</h3>
+                <p>
+                  Pipeline open source em Python para ingestão automatizada de documentos (PDF,
+                  DOCX, XLSX, PPTX, HTML), chunking semântico, geração de embeddings, deduplicação
+                  via hash MD5 e indexação vetorial no ChromaDB pronto para Docker.
+                </p>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>RAG</span>
+                  <span>ChromaDB</span>
+                  <span>Embeddings</span>
+                  <span>Docker</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/S0gitare/knowledge-indexer"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-link"
+                  >
+                    <i data-lucide="code-2"></i>
+                    <span>Ver Repositório</span>
+                  </a>
+                </div>
               </div>
-            </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-image-placeholder card-visual-banner">
+                <div class="visual-banner-icons">
+                  <i data-lucide="bar-chart-3"></i>
+                  <i data-lucide="shield-check"></i>
+                  <i data-lucide="server"></i>
+                </div>
+                <span class="project-kind-badge">Corporativo · Diretoria</span>
+              </div>
+              <div class="card-content">
+                <h3>Relatório Nexus</h3>
+                <p>
+                  Plataforma web de indicadores operacionais e produtividade usada pela diretoria do
+                  Grupo Planning. Arquitetura focada em LGPD com processamento de dados sensíveis
+                  estritamente em memória e persistência apenas de métricas agregadas.
+                </p>
+                <div class="project-tags">
+                  <span>React</span>
+                  <span>TypeScript</span>
+                  <span>FastAPI</span>
+                  <span>PostgreSQL</span>
+                  <span>Docker</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-image-placeholder">
+                <img
+                  src="images/intranet.png"
+                  alt="Argus e Intranet Corporativa - Grupo Planning"
+                  class="w-full h-full object-cover"
+                />
+                <span class="project-kind-badge">Corporativo · End-to-End</span>
+              </div>
+              <div class="card-content">
+                <h3>Argus &amp; Intranet Corporativa</h3>
+                <p>
+                  Ecossistema interno completo: <strong>Argus</strong> para gestão de ativos e
+                  chamados de TI substituindo planilhas (React, Express, Prisma, PostgreSQL, JWT) e
+                  <strong>Intranet Local-First</strong> com PocketBase, Nginx, OTP corporativo e
+                  Cookie Gate na borda.
+                </p>
+                <div class="project-tags">
+                  <span>React</span>
+                  <span>Prisma</span>
+                  <span>PostgreSQL</span>
+                  <span>PocketBase</span>
+                  <span>Nginx</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card portfolio-card">
+              <div class="card-image-placeholder">
+                <img
+                  src="images/fasturl.png"
+                  alt="Iris-Bot e FastUrl - Projetos Open Source"
+                  class="w-full h-full object-cover"
+                />
+                <span class="project-kind-badge">Open Source · API &amp; Bot</span>
+              </div>
+              <div class="card-content">
+                <h3>Iris-Bot &amp; FastUrl</h3>
+                <p>
+                  <strong>Iris-Bot:</strong> assistente modular de WhatsApp com Google Gemini,
+                  análise de mídia e persistência híbrida (Node.js + Python).
+                  <strong>FastUrl:</strong> API minimalista de encurtamento de links com slugs
+                  personalizados e expiração automática em FastAPI.
+                </p>
+                <div class="project-tags">
+                  <span>FastAPI</span>
+                  <span>Python</span>
+                  <span>Node.js</span>
+                  <span>Google Gemini</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/S0gitare/Iris-Bot"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-link"
+                  >
+                    <i data-lucide="code-2"></i>
+                    <span>Iris-Bot</span>
+                  </a>
+                  <a
+                    href="https://github.com/S0gitare/FastUrl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-link"
+                  >
+                    <i data-lucide="code-2"></i>
+                    <span>FastUrl</span>
+                  </a>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
-      <section id="contato" class="section bg-alt reveal section-nav">
+
+      <section id="contato" class="section reveal section-nav">
         <div class="container">
           <div class="section-header">
             <h2>Entre em Contato</h2>
           </div>
           <div class="contact-grid">
             <div class="contact-info">
-              <p class="text-justify">Estou sempre de olho em novas e melhores oportunidades para somar e evoluir profissionalmente. Se quiser colaborar em um projeto ou conversar sobre novas vagas, sinta-se à vontade para entrar em contato.</p>
+              <p class="text-justify">
+                Aberto a conversas sobre oportunidades remotas em Engenharia de IA Aplicada,
+                Automação e Desenvolvimento Full Stack (Pleno / Tech Lead em times enxutos), além de
+                projetos técnicos de alto impacto.
+              </p>
               <div class="info-item">
                 <i data-lucide="map-pin"></i>
-                <span>Belém, Pará - Brasil</span>
+                <span>Belém, Pará — Brasil (Disponível para Remoto)</span>
               </div>
               <div class="info-item">
                 <i data-lucide="mail"></i>
@@ -250,20 +587,40 @@
               </div>
             </div>
             <div class="contact-social-grid">
-              <a href="https://wa.me/91988054024" target="_blank" class="social-contact-card">
-                <img src="images/whatsapp.png" alt="WhatsApp" class="social-icon-img">
+              <a
+                href="https://wa.me/5591988054024"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-contact-card"
+              >
+                <img src="images/whatsapp.png" alt="WhatsApp" class="social-icon-img" />
                 <span>WhatsApp</span>
               </a>
-              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alecsanderh.lima@gmail.com" target="_blank" class="social-contact-card">
-                <img src="images/e-mail.png" alt="E-mail" class="social-icon-img">
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=alecsanderh.lima@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-contact-card"
+              >
+                <img src="images/e-mail.png" alt="E-mail" class="social-icon-img" />
                 <span>E-mail</span>
               </a>
-              <a href="https://github.com/S0gitare" target="_blank" class="social-contact-card">
-                <img src="images/github.png" alt="GitHub" class="social-icon-img">
+              <a
+                href="https://github.com/S0gitare"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-contact-card"
+              >
+                <img src="images/github.png" alt="GitHub" class="social-icon-img" />
                 <span>GitHub</span>
               </a>
-              <a href="https://www.linkedin.com/in/alecsanderhslima" target="_blank" class="social-contact-card">
-                <img src="images/linkedin.png" alt="LinkedIn" class="social-icon-img">
+              <a
+                href="https://www.linkedin.com/in/alecsanderhslima"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-contact-card"
+              >
+                <img src="images/linkedin.png" alt="LinkedIn" class="social-icon-img" />
                 <span>LinkedIn</span>
               </a>
             </div>
@@ -271,14 +628,14 @@
         </div>
       </section>
     </main>
+
     <footer class="footer">
       <div class="container">
-        <p>&copy; 2026 | Alecsander H. S. Lima</p>
-        <p class="footer-note">Construído com criatividade e tecnologia.</p>
+        <p>&copy; 2026 | Alecsander Lima</p>
+        <p class="footer-note">Engenharia de IA Aplicada, Automação &amp; Desenvolvimento Full Stack.</p>
       </div>
     </footer>
     <script>
-      // Inicializa os ícones Lucide
       lucide.createIcons();
     </script>
   </body>
